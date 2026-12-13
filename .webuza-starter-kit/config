@@ -1,0 +1,20 @@
+# Starter Kit settings for .webuza-starter-kit/preflight.sh and .webuza-starter-kit/webuza.mjs.
+# Filled during APPLY and Git setup (.webuza-starter-kit/prompts/03-setup-git-github.md).
+# Format: key=value, no spaces or quotes. No secrets.
+# An empty value means "not agreed" — push will be stopped.
+
+# private or public
+visibility=
+
+# Agreed origin URL, e.g. https://github.com/owner/project.git
+remote=
+
+# Main branch
+branch=main
+
+# Large file threshold in MiB
+large_file_mib=50
+
+# New Starter Kit version check: daily — once a day at session start, off — disabled.
+# The script only reads the latest release number on GitHub; no project data is sent.
+update_check=daily

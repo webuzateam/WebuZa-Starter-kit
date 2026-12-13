@@ -38,5 +38,8 @@ service-account*.json
 # Local AI client settings that may contain personal data
 .claude/settings.local.json
 
+# Personal and temporary Starter Kit files: new version check cache, etc.
+.webuza-starter-kit/local/
+
 # Caches, builds and dependencies (node_modules/, .venv/, dist/, etc.)
 # are added here only per the confirmed project policy.

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Starter Kit: checks staged files before every commit.
+# Enable with: git config core.hooksPath .webuza-starter-kit/hooks
+exec bash "$(git rev-parse --show-toplevel)/.webuza-starter-kit/preflight.sh" --staged
