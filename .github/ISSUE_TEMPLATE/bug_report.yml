@@ -9,7 +9,7 @@ body:
     id: version
     attributes:
       label: Версия Starter Kit
-      description: Содержимое файла .starter-kit/VERSION
+      description: Содержимое файла .webuza-starter-kit/VERSION
     validations:
       required: true
   - type: input

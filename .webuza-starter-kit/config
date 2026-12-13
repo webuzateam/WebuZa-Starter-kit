@@ -1,0 +1,20 @@
+# Настройки Starter Kit для .webuza-starter-kit/preflight.sh и .webuza-starter-kit/webuza.mjs.
+# Заполняются на этапе ПРИМЕНИТЬ и при настройке Git (.webuza-starter-kit/prompts/03-setup-git-github.md).
+# Формат: ключ=значение, без пробелов и кавычек. Никаких секретов.
+# Пустое значение означает «не согласовано» — push будет остановлен.
+
+# private или public
+visibility=
+
+# Согласованный URL origin, например https://github.com/owner/project.git
+remote=
+
+# Основная ветка
+branch=main
+
+# Порог крупного файла в MiB
+large_file_mib=50
+
+# Проверка новой версии Starter Kit: daily — раз в сутки при начале сессии, off — выключена.
+# Скрипт только читает номер последнего релиза на GitHub; данные проекта не отправляются.
+update_check=daily
